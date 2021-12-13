@@ -64,15 +64,27 @@ $schema: Dialog
         说:
         - 平时最常见的录制方法之一就是手机或摄像机进行教学实录，即**移动设备录制型**，例如👇。
       
-     - 图片:
-         路径: https://static.cleword.cn/uploads/bd22a41b/jmBM5xOvDhOGEgqY9aVQt.webp.png
-         尺寸: 4 # 范围1~7
-         对齐: 居中    
+    - 图片:
+        地址: https://static.cleword.cn/uploads/bd22a41b/m7ADJgueb1pwmXEVgP94r.webp.png
+        # 图片地址   图片地址不可使用本地图片路径地址
+        更大自适应尺寸: 是  #可省略
+        对齐: 居中   
 
     - 发言:
         谁: 琦琦
         说:
-        - 我还看到很多微课视频里老师站在虚拟背景中进行讲解，有的甚至还有字幕。
+        - 我还看到很多微课视频里老师站在虚拟背景中进行讲解，有的甚至还有字幕👇。
+        
+    - 图片:
+        地址: https://static.cleword.cn/uploads/bd22a41b/FzXPKlbR8A3USaytKfLgZ.webp.png
+        # 图片地址   图片地址不可使用本地图片路径地址
+        更大自适应尺寸: 是  #可省略
+        对齐: 居中   
+        
+        
+    - 发言:
+        谁: 琦琦
+        说:       
         - 这种和直接拍摄的教学实录属于同一类吗？
 
     - 发言:
@@ -87,8 +99,14 @@ $schema: Dialog
     - 发言:
         谁: 小兰  
         说:
-        - 另一种常见的录制方式是计算机录屏
+        - 另一种常见的录制方式是**计算机录屏**，教学者运用演示软件进行演示并录制屏幕，并辅以录音和字幕。该类微课常用于解题或讲授知识点👇。
         
+    - 图片:
+        地址: https://static.cleword.cn/uploads/bd22a41b/FzXPKlbR8A3USaytKfLgZ.webp.png
+        # 图片地址   图片地址不可使用本地图片路径地址
+        更大自适应尺寸: 是  #可省略
+        对齐: 居中  
+
     - 单选: 
         选项:
         - 微课这一个词我们听的越来越多，但究竟什么是微课呢？
