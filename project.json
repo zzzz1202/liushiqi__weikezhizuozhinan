@@ -1,15 +1,15 @@
 {
-  "input": "src",
+  "name": "微课制作指南",
+  "description": "",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
   "system": {
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
-  },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "对话式课程",
-  "description": ""
+  }
 }
