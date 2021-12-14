@@ -1,7 +1,7 @@
 {
   "name": "微课制作指南",
   "description": "微课制作简要指导",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
