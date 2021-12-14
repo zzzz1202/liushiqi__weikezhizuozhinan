@@ -118,7 +118,7 @@ $schema: Dialog
     - 发言:
         谁: 小兰
         说:
-        - 这一点我们可以观看一下中国微课网上的讲解视频，看看官方是这么说的吧👇。
+        - 这一点我们可以观看一下中国微课网上的讲解视频，看看官方是怎么说的吧👇。
       
     - 视频:
         地址: https://static.cleword.cn/uploads/bd22a41b/jX93JNDgO3q8W5zhNCM0p.mp4
