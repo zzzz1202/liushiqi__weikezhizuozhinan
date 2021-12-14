@@ -1,6 +1,6 @@
 {
   "name": "微课制作指南",
-  "description": "",
+  "description": "微课制作简要指导",
   "version": "0.0.1",
   "main": "main",
   "input": "src",
@@ -11,5 +11,6 @@
   "system": {
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
-  }
+  },
+  "cover": "https://static.cleword.cn/uploads/bd22a41b/1dcHrrU9ceQPefCJMAbbZ.webp.png"
 }
