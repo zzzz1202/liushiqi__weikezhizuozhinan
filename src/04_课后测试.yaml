@@ -44,7 +44,7 @@ $schema: Dialog
             
           
       - Survey:
-          type: 多选
+          type: 单选
           title: 2、下面关于微课制作的描述不正确的是（）？
           options:
             - 标记: A
